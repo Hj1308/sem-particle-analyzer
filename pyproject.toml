@@ -9,7 +9,7 @@ description = "Watershed-based segmentation and size analysis of particles in SE
 readme = "README.md"
 license = { file = "LICENSE" }
 authors = [{ name = "Hoda Jafari" }]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = [
     "opencv-python>=4.5",
     "numpy>=1.20",

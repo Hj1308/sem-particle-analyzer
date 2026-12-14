@@ -46,7 +46,7 @@ pip install -e .            # or: pip install -r requirements.txt
 `pip install -e .` also installs the `sem-particle-analyzer` command
 (same options as `python particle_analyzer.py`).
 
-Tested on Python 3.9+.
+Tested on Python 3.10+.
 
 ---
 
